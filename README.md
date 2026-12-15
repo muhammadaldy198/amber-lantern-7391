@@ -1,10 +1,12 @@
 # amber-lantern-7391: The 5 A.M. Alarm Clock Text-Off
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-The%205%20A.M.%20Alarm%20Clock%20Text--Off-ff6a00)](https://make.fun/bounties/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
-[![make.fun rank](https://make.fun/api/badge/muhammadaldy198/amber-lantern-7391/rank.svg)](https://make.fun/bounties/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/leaderboard)
-[![make.fun reward](https://make.fun/api/badge/muhammadaldy198/amber-lantern-7391/reward.svg)](https://make.fun/bounties/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
+[![make.fun](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/muhammadaldy198/amber-lantern-7391/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/leaderboard)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/muhammadaldy198/amber-lantern-7391/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
 
-Bounty: https://make.fun/bounties/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192
+Entry for the make.fun bounty: https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192
+
+Bounty: https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192
 
 ## Entry
 
