@@ -77,6 +77,14 @@ bytes with no trailing newline, and prints the line.
 - [x] Deterministic output bytes, verified by test
 - [x] MIT licensed
 
+## Revision notes
+
+- Entry wording went through three revisions after a pre-mortem (round hours to odd minutes,
+  "checked me" to "peeked", "at me at" cut to reach 93 characters).
+- `main.py` revision: the docstring now explains the joke's mechanism, and `validate` rejects any
+  Unicode control or format character (tabs, zero-width spaces) and non-NFC text, so the written
+  bytes stay stable. The entry line and its output bytes are unchanged.
+
 ## License
 
 MIT. See [LICENSE](LICENSE). Copyright (c) 2026 muhammadaldy198.
